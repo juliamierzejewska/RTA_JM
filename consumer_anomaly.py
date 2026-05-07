@@ -25,6 +25,5 @@ for message in consumer:
     ]
 
     if len(user_history[user_id]) > 3:
-        tx_count = len(user_history[user_id])
-        print(f" ALERT! Użytkownik {user_id} wykonał {tx_count} transakcje w 60s!")
+        print(f" ALERT! Użytkownik {user_id} wykonał więcej niż 3 transakcje w 60s!")
         print("-" * 50)
